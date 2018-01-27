@@ -4,7 +4,7 @@ Limited time to cure
 4 Humours and 4 Symptoms are paired randomly
 - This is the code/solution
 
-Time of game = X
+Time of game = X (20 minutes for demo)
 * Time decreases in real time
 * Scans decrease time -2
 * Cures decrease time -1
