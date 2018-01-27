@@ -2,9 +2,9 @@
 * Limited time to cure
 * Interaction transmits disease in form of lost time
 * Interaction required to solve
+* Attempting to solve/cure disease transmits disease in form of lost time for wrong answer
 
-* 4 Humours and 4 Symptoms are paired randomly
-- This is the code/solution
+
 
 Time of game = X (20 minutes for demo)
 * Time decreases in real time
@@ -12,6 +12,8 @@ Time of game = X (20 minutes for demo)
 * Cures decrease time -1
 
 1.  Game starts, timer starts (20 minutes)
+* 4 Humours and 4 Symptoms are paired randomly
+-- This is the code/solution
 
 2.  Players scan
 - Get two random pieces of information
