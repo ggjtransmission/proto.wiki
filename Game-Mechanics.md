@@ -1,9 +1,9 @@
-All players are diseased
-Limited time to cure
-Interaction transmits disease in form of lost time
-Interaction required to solve
+* All players are diseased
+* Limited time to cure
+* Interaction transmits disease in form of lost time
+* Interaction required to solve
 
-4 Humours and 4 Symptoms are paired randomly
+* 4 Humours and 4 Symptoms are paired randomly
 - This is the code/solution
 
 Time of game = X (20 minutes for demo)
