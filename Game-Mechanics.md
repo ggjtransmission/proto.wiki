@@ -16,9 +16,12 @@ Time of game = X (20 minutes for demo)
 - Players never get the same information in subsequent scans
 - Populates on their page
 - Any found pairs transmit to all players
+- Game time decreases 2 minutes per scan
 
 3. Players may Cure at any point
-- Guess/Cure is wrong = decrease time
+- Guess/Cure is correct = Win
+- Guess/cure is wrong
+-- Game time decreases 1 minute
 - Back to game screen
 
 4. Time decrease propogates to all devices
