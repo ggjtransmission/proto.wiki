@@ -8,14 +8,14 @@
 
 Time of game = X (20 minutes for demo)
 * Time decreases in real time
-* Scans decrease time -2
+* Scans/Examine decrease time -2
 * Cures decrease time -1
 
 1.  Game starts, timer starts (20 minutes)
 * 4 Humours and 4 Symptoms are paired randomly
 -- This is the code/solution
 
-2.  Players scan
+2.  Players scan/examine
 - Get two random pieces of information
 - Players never get the same information in subsequent scans
 - Populates on their page
