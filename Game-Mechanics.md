@@ -24,8 +24,8 @@ Time of game = X (20 minutes for demo)
 
 3. Players may Cure at any point
 - Guess/Cure is correct = Win
-- Guess/cure is wrong
--- Game time decreases 1 minute
-- Back to game screen
+- Guess/cure is wrong = Game time decreases 1 minute
+- Notification of wrong answer
 
-4. Time decrease propogates to all devices
+4. Time decreases propagate to all devices each time they happen
+- Notification on page
