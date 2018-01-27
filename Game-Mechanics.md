@@ -29,3 +29,5 @@ Time of game = X (20 minutes for demo)
 
 4. Time decreases propagate to all devices each time they happen
 - Notification on page
+
+5. Timer reaches 0 = game over
