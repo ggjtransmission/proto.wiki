@@ -5,9 +5,9 @@ Limited time to cure
 - This is the code/solution
 
 Time of game = X
-*Time decreases in real time
-*Scans decrease time -2
-*Cures decrease time -1
+* Time decreases in real time
+* Scans decrease time -2
+* Cures decrease time -1
 
 1.  Game starts, timer starts (20 minutes)
 
