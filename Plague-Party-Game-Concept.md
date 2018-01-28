@@ -14,7 +14,7 @@ It's simple and fast, but with compelling enough game-play to spark interest but
 
 Technology is often seen as a detriment to personal interaction; but it can be a facilitator with AR constructs where the AR is not intrusive, and is in fact complimentary to the situation or event.
 
-Transmission was the prompt used to create the game.  Transmission of a game disease, transmission of information about the disease to the player and transmission of certain cooperative information uncovered.  These are the transmission elements of AR game.
+Transmission was the prompt used to create the game.  Transmission of a simulated game disease, transmission of information about the disease to the player and transmission of certain cooperative information players uncover.  
 
 Additionally, there's the transmission of personal contacts made because the game requires meeting and talking to potential strangers at a party.  Along the way you may transmit your name, your job, your dogs name, or any of an endless number of personal things that are discussed at parties.
 
