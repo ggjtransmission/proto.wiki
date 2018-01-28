@@ -10,4 +10,8 @@ In order to cure the disease you must find the correct pairs, and the sequence, 
 
 To find the clues you need, you'll need to examine the other players for clues.  Find one of the other players and input their player code, then examine them. It is customary to introduce yourself and make eye contact!
 
-You will receive two pieces of information about the pairs and sequence of the cure.  They will automatically be input in your medical chart.  Once you have enough information you can try a cure.  Any pairs discovered by any player will immediately transmitted to all players though the correct position will no.  You can use what you have discovered, as well as deductive reasoning using the common pair information to make an educated guess about the cure pairs and sequence.
+You will receive two pieces of information about the pairs and sequence of the cure.  They will automatically be input in your medical chart.  Once you have enough information you can try a cure.  But be careful, a bad cure guess will accelerate the infection!  
+
+Any pairs discovered by any player will be immediately transmitted to all players though the correct position will not.  You can use what you have discovered, as well as deductive reasoning using the common pair information to make an educated guess about the cure pairs and sequence.
+
+Remember the clock is ticking when the game starts.  Examinations spread the disease, wrong guesses spread the disease so pay attention to the mortality rate.  Most importantly remember you have to interact with every player!
