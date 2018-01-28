@@ -4,10 +4,10 @@ You are all infected with a random disease and have a limited time to find a cur
 
 Create a game using the create button or join an existing game by pressing join.
 
-Once a game is started you have a limited time to cure it.  The mortality bar will show you your current mortality rate.  when it hits 100 percent you are dead.
+Once a game is started you have a limited time to cure it.  The mortality bar will show you your current mortality rate.  when it hits 100 percent you are dead.  The only way to live is to interact with the other players.  
 
-In order to cure the disease you must find the correct pairs, and the sequence of Humours and Symptoms.  Humours are old timey concepts of medicine.  No wonder you're sick!  Once you have the correct pairs and sequence you can attempt a cure.  But beware, if you're wrong the disease spreads faster.
+In order to cure the disease you must find the correct pairs, and the sequence, of Humours and Symptoms.  Humours are old timey concepts of medicine.  No wonder you're sick!  Once you have the correct pairs and sequence you can attempt a cure.  But beware, if you're wrong the disease spreads faster.
 
 To find the clues you need, you'll need to examine the other players for clues.  Find one of the other players and input their player code, then examine them. It is customary to introduce yourself and make eye contact!
 
-You will receive two pieces of information about the pairs and sequence of the cure.  They will automatically be input in your medical chart.  Once you have enough information you can try a cure.
+You will receive two pieces of information about the pairs and sequence of the cure.  They will automatically be input in your medical chart.  Once you have enough information you can try a cure.  Any pairs discovered by any player will immediately transmitted to all players though the correct position will no.  You can use what you have discovered, as well as deductive reasoning using the common pair information to make an educated guess about the cure pairs and sequence.
