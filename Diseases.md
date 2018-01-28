@@ -8,561 +8,283 @@
 
 * Guess = Attempt Cure
 
-Ablepsy
+Ablepsy-Blindness
 
-Blindness
+Ague-Malarial Fever
 
-Ague
+American plague-Yellow fever
 
-Malarial Fever
+Anasarca-Generalized massive edema
 
-American plague
+Aphonia-Laryngitis
 
-Yellow fever
+Aphtha-The infant disease "thrush"
 
-Anasarca
+Apoplexy-Paralysis due to stroke
 
-Generalized massive edema
+Asphyxia-Cyanotic and lack of oxygen
 
-Aphonia
+Atrophy-Wasting away or diminishing in size.
 
-Laryngitis
+Bad Blood-Syphilis
 
-Aphtha
+Bilious fever-Typhoid, malaria, hepatitis or elevated temperature and bile emesis
 
-The infant disease "thrush"
+Biliousness-Jaundice associated with liver disease
 
-Apoplexy
+Black plague or death-Bubonic plague
 
-Paralysis due to stroke
+Black fever-Acute infection with high temperature and dark red skin lesions and high mortality rate
 
-Asphyxia
+Black pox-Black Small pox
 
-Cyanotic and lack of oxygen
+Black vomit-Vomiting old black blood due to ulcers or yellow fever
 
-Atrophy
+Blackwater fever-Dark urine associated with high temperature
 
-Wasting away or diminishing in size.
+Bladder in throat-Diphtheria (Seen on death certificates)
 
-Bad Blood
+Blood poisoning-Bacterial infection; septicemia
 
-Syphilis
+Bloody flux-Bloody stools
 
-Bilious fever
+Bloody sweat-Sweating sickness
 
-Typhoid, malaria, hepatitis or elevated temperature and bile emesis
+Bone shave-Sciatica
 
-Biliousness
+Brain fever-Meningitis
 
-Jaundice associated with liver disease
+Breakbone-Dengue fever
 
-Black plague or death
+Bright's disease-Chronic inflammatory disease of kidneys
 
-Bubonic plague
+Bronze John-Yellow fever
 
-Black fever
+Bule-Boil, tumor or swelling
 
-Acute infection with high temperature and dark red skin lesions and high mortality rate
+Cachexia-Malnutrition
 
-Black pox
+Cacogastric-Upset stomach
 
-Black Small pox
+Cacospysy-Irregular pulse
 
-Black vomit
+Caduceus-Subject to falling sickness or epilepsy
 
-Vomiting old black blood due to ulcers or yellow fever
+Camp fever aka Camp diarrhea-Typhus
 
-Blackwater fever
+Canine madness-Rabies, hydrophobia
 
-Dark urine associated with high temperature
+Canker-Ulceration of mouth or lips or herpes simplex
 
-Bladder in throat
+Catalepsy-Seizures / trances
 
-Diphtheria (Seen on death certificates)
+Catarrhal-Cattarh is a cold (the al at the end makes it an adjective): Nose and throat discharge from cold or allergy
 
-Blood poisoning
+Cerebritis-Inflammation of cerebrum or lead poisoning
 
-Bacterial infection; septicemia
+Chilblain-Swelling of extremities caused by exposure to cold
 
-Bloody flux
+Childbed fever-Infection following birth of a child
 
-Bloody stools
+Chin cough-Whooping cough
 
-Bloody sweat
+Chlorosis-Iron deficiency anemia
 
-Sweating sickness
+Cholera-Acute severe contagious diarrhea with intestinal lining sloughing
 
-Bone shave
+Cholera morbus-Characterized by nausea, vomiting, abdominal cramps, elevated temperature, etc. Could be appendicitis
 
-Sciatica
+Cholecystitis-Inflammation of the gall bladder
 
-Brain fever
+Cholelithiasis-Gall stones
 
-Meningitis
+Chorea-Disease characterized by convulsions, contortions and dancing
 
-Breakbone
+Cold plague-Ague which is characterized by chills
 
-Dengue fever
+Colic-An abdominal pain and cramping
 
-Bright's disease
+Congestive chills-Malaria
 
-Chronic inflammatory disease of kidneys
+Consumption-Tuberculosis
 
-Bronze John
+Congestion-Any collection of fluid in an organ, like the lungs
 
-Yellow fever
+Congestive chills-Malaria with diarrhea
 
-Bule
+Congestive fever-Malaria
 
-Boil, tumor or swelling
+Corruption-Infection
 
-Cachexia
+Coryza-A cold
 
-Malnutrition
+Costiveness-Constipation
 
-Cacogastric
+Cramp colic-Appendicitis
 
-Upset stomach
+Crop sickness-Overextended stomach
 
-Cacospysy
+Croup-Laryngitis, diphtheria, or strep throat
 
-Irregular pulse
+Cyanosis-Dark skin color from lack of oxygen in blood
 
-Caduceus
+Cynanche-Diseases of throat
 
-Subject to falling sickness or epilepsy
+Cystitis-Inflammation of the bladder
 
-Camp fever aka Camp diarrhea
+Day fever-Fever lasting one day; sweating sickness
 
-Typhus
+Debility-Lack of movement or staying in bed
 
-Canine madness
+Decrepitude-Feebleness due to old age
 
-Rabies, hydrophobia
+Delirium tremens-Hallucinations due to alcoholism
 
-Canker
+Dengue-Infectious fever endemic to East Africa
 
-Ulceration of mouth or lips or herpes simplex
+Dentition-Cutting of teeth
 
-Catalepsy
+Deplumation-Is falling of eyelashes as result of disease (not the disease itself). Tumor of the eyelids which causes hair loss
 
-Seizures / trances
+Diary fever-A fever that lasts one day
 
-Catarrhal
+Diphtheria-Contagious disease of the throat
 
-Cattarh is a cold (the al at the end makes it an adjective): Nose and throat discharge from cold or allergy
+Distemper-Usually animal disease with malaise, discharge from nose and throat, anorexia
 
-Cerebritis
+Dock fever-Yellow fever
 
-Inflammation of cerebrum or lead poisoning
+Dropsy-Edema (swelling), often caused by kidney or heart disease
 
-Chilblain
+Dropsy of the Brain-Encephalitis
 
-Swelling of extremities caused by exposure to cold
+Dry Bellyache-Lead poisoning
 
-Childbed fever
+Dyscrasia-An abnormal body condition
 
-Infection following birth of a child
+Dysentery-Inflammation of colon with frequent passage of mucous and Blood
 
-Chin cough
+Dysorexy-Reduced appetite
 
-Whooping cough
+Dyspepsia-Indigestion and heartburn. Heart attack symptoms
 
-Chlorosis
+Dysuria-Difficulty in urination
 
-Iron deficiency anemia
+Eclampsia-Symptoms of epilepsy, convulsions during labor
 
-Cholera
+Ecstasy-A form of catalepsy characterized by loss of reason
 
-Acute severe contagious diarrhea with intestinal lining sloughing
+Edema-Nephrosis; swelling of tissues
 
-Cholera morbus
+Edema of lungs-Congestive heart failure, a form of dropsy
 
-Characterized by nausea, vomiting, abdominal cramps, elevated temperature, etc. Could be appendicitis
+Eel thing-Erysipelas
 
-Cholecystitis
+Elephantiasis-A form of leprosy
 
-Inflammation of the gall bladder
+Encephalitis aka sleeping sickness-Swelling of brain
 
-Cholelithiasis
+Enteric fever-Typhoid fever
 
-Gall stones
+Enterocolitis-Inflammation of the intestines
 
-Chorea
+Enteritis-Inflammations of the bowels
 
-Disease characterized by convulsions, contortions and dancing
+Epistaxis-Nose bleed
 
-Cold plague
+Erysipelas-Contagious skin disease, due to Streptococci with vesicular and bulbous lesions
 
-Ague which is characterized by chills
+Extravasted blood-Rupture of a blood vessel
 
-Colic
+Falling sickness-Epilepsy
 
-An abdominal pain and cramping
+Fatty Liver-Cirrhosis of liver
 
-Congestive chills
+Fits-Sudden attack or seizure of muscle activity
 
-Malaria
+Flux-An excessive flow or discharge of fluid like hemorrhage or diarrhea
 
-Consumption
+Flux of humour-Circulation
 
-Tuberculosis
+French pox-Syphilis
 
-Congestion
+Gathering-A collection of pus
 
-Any collection of fluid in an organ, like the lungs
+Glandular fever-Mononucleosis
 
-Congestive chills
+Great pox-Syphilis
 
-Malaria with diarrhea
+Green fever / Green sickness-Anemia
 
-Congestive fever
+Grippe/grip-Influenza like symptoms
 
-Malaria
+Grocer's itch-Skin disease caused by mites in sugar or flour
 
-Corruption
+Heart sickness-Condition caused by loss of salt from body
 
-Infection
+Heat stroke-Body temperature elevates because of surrounding environment temperature and body does not perspire to reduce temperature. Coma and death result if not reversed
 
-Coryza
+Hectical complaint-Recurrent fever
 
-A cold
+Hematemesis-Vomiting blood
 
-Costiveness
+Hematuria-Bloody urine
 
-Constipation
+Hemiplegy-Paralysis of one side of body
 
-Cramp colic
+Hip gout-Osteomylitis
 
-Appendicitis
+Horrors-Delirium tremens
 
-Crop sickness
+Hydrocephalus-Enlarged head, water on the brain
 
-Overextended stomach
+Hydropericardium-Heart dropsy
 
-Croup
+Hydrophobia-Rabies
 
-Laryngitis, diphtheria, or strep throat
+Hydrothorax-Dropsy in chest
 
-Cyanosis
+Hypertrophic-Enlargement of any structure, like a scar, muscle, or organ
 
-Dark skin color from lack of oxygen in blood
+Impetigo-Contagious skin disease characterized by pustules
 
-Cynanche
+Inanition-Physical condition resulting from lack of food
 
-Diseases of throat
+Infantile paralysis-Polio
 
-Cystitis
+Intestinal colic-Abdominal pain due to improper diet
 
-Inflammation of the bladder
+Jail fever-Typhus
 
-Day fever
+Jaundice-Condition caused by blockage of intestines
 
-Fever lasting one day; sweating sickness
+King's evil-"King's evil" is swelling of joints and lymph glands or scrofula, not necessarily from TB (the touch of a king was supposed to cure it)
 
-Debility
+Kruchhusten-Whooping cough
 
-Lack of movement or staying in bed
+Lagrippe-Influenza
 
-Decrepitude
+Lockjaw-Tetanus or infectious disease affecting the muscles of the neck and jaw. Untreated, it is fatal in 8 days
 
-Feebleness due to old age
+Lues disease-Syphilis
 
-Delirium tremens
+Lues venera-Venereal disease
 
-Hallucinations due to alcoholism
+Lumbago-Back pain
 
-Dengue
+Lung fever-Pneumonia or tuberculosis
 
-Infectious fever endemic to East Africa
+Lung sickness-Tuberculosis
 
-Dentition
+Lying in-Time of delivery of infant
 
-Cutting of teeth
+Malignant sore throat-Diphtheria
 
-Deplumation
+Mania-Insanity
 
-Is falling of eyelashes as result of disease (not the disease itself). Tumor of the eyelids which causes hair loss
+Marasmus-Progressive wasting away of body, like malnutrition
 
-Diary fever
-
-A fever that lasts one day
-
-Diphtheria
-
-Contagious disease of the throat
-
-Distemper
-
-Usually animal disease with malaise, discharge from nose and throat, anorexia
-
-Dock fever
-
-Yellow fever
-
-Dropsy
-
-Edema (swelling), often caused by kidney or heart disease
-
-Dropsy of the Brain
-
-Encephalitis
-
-Dry Bellyache
-
-Lead poisoning
-
-Dyscrasia
-
-An abnormal body condition
-
-Dysentery
-
-Inflammation of colon with frequent passage of mucous and Blood
-
-Dysorexy
-
-Reduced appetite
-
-Dyspepsia
-
-Indigestion and heartburn. Heart attack symptoms
-
-Dysuria
-
-Difficulty in urination
-
-Eclampsia
-
-Symptoms of epilepsy, convulsions during labor
-
-Ecstasy
-
-A form of catalepsy characterized by loss of reason
-
-Edema
-
-Nephrosis; swelling of tissues
-
-Edema of lungs
-
-Congestive heart failure, a form of dropsy
-
-Eel thing
-
-Erysipelas
-
-Elephantiasis
-
-A form of leprosy
-
-Encephalitis aka sleeping sickness
-
-Swelling of brain
-
-Enteric fever
-
-Typhoid fever
-
-Enterocolitis
-
-Inflammation of the intestines
-
-Enteritis
-
-Inflammations of the bowels
-
-Epistaxis
-
-Nose bleed
-
-Erysipelas
-
-Contagious skin disease, due to Streptococci with vesicular and bulbous lesions
-
-Extravasted blood
-
-Rupture of a blood vessel
-
-Falling sickness
-
-Epilepsy
-
-Fatty Liver
-
-Cirrhosis of liver
-
-Fits
-
-Sudden attack or seizure of muscle activity
-
-Flux
-
-An excessive flow or discharge of fluid like hemorrhage or diarrhea
-
-Flux of humour
-
-Circulation
-
-French pox
-
-Syphilis
-
-Gathering
-
-A collection of pus
-
-Glandular fever
-
-Mononucleosis
-
-Great pox
-
-Syphilis
-
-Green fever / Green sickness
-
-Anemia
-
-Grippe/grip
-
-Influenza like symptoms
-
-Grocer's itch
-
-Skin disease caused by mites in sugar or flour
-
-Heart sickness
-
-Condition caused by loss of salt from body
-
-Heat stroke
-
-Body temperature elevates because of surrounding environment temperature and body does not perspire to reduce temperature. Coma and death result if not reversed
-
-Hectical complaint
-
-Recurrent fever
-
-Hematemesis
-
-Vomiting blood
-
-Hematuria
-
-Bloody urine
-
-Hemiplegy
-
-Paralysis of one side of body
-
-Hip gout
-
-Osteomylitis
-
-Horrors
-
-Delirium tremens
-
-Hydrocephalus
-
-Enlarged head, water on the brain
-
-Hydropericardium
-
-Heart dropsy
-
-Hydrophobia
-
-Rabies
-
-Hydrothorax
-
-Dropsy in chest
-
-Hypertrophic
-
-Enlargement of any structure, like a scar, muscle, or organ
-
-Impetigo
-
-Contagious skin disease characterized by pustules
-
-Inanition
-
-Physical condition resulting from lack of food
-
-Infantile paralysis
-
-Polio
-
-Intestinal colic
-
-Abdominal pain due to improper diet
-
-Jail fever
-
-Typhus
-
-Jaundice
-
-Condition caused by blockage of intestines
-
-King's evil
-
-"King's evil" is swelling of joints and lymph glands or scrofula, not necessarily from TB (the touch of a king was supposed to cure it)
-
-Kruchhusten
-
-Whooping cough
-
-Lagrippe
-
-Influenza
-
-Lockjaw
-
-Tetanus or infectious disease affecting the muscles of the neck and jaw. Untreated, it is fatal in 8 days
-
-Lues disease
-
-Syphilis
-
-Lues venera
-
-Venereal disease
-
-Lumbago
-
-Back pain
-
-Lung fever
-
-Pneumonia or tuberculosis
-
-Lung sickness
-
-Tuberculosis
-
-Lying in
-
-Time of delivery of infant
-
-Malignant sore throat
-
-Diphtheria
-
-Mania
-
-Insanity
-
-Marasmus
-
-Progressive wasting away of body, like malnutrition
-
-Membranous Croup
-
-Diphtheria
+Membranous Croup-Diphtheria
 
 Meningitis-Inflammations of brain or spinal cord
 
