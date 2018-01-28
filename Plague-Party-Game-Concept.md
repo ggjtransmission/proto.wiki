@@ -2,7 +2,7 @@ Plague Party Concept
 
 Plague Party is a social AR game played in the margins.
 
-The margins are the times in peoples lives filled with inactivity or idle time.  A party is usually an active event, but there is dead time even at a party.  Depending on a individual personalities the idle time can be longer or shorter.
+The margins are the times in peoples lives filled with inactivity or idle time.  A party is usually an active event, but there's dead time even at a party.  Depending on individual personalities the idle time can be longer or shorter.
 
 It's a game played not because a player went to a party to play it, it's played because they went to a party.
 
