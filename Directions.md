@@ -10,4 +10,4 @@ In order to cure the disease you must find the correct pairs, and the sequence o
 
 To find the clues you need, you'll need to examine the other players for clues.  Find one of the other players and input their player code, then examine them. It is customary to introduce yourself and make eye contact!
 
-You will receive two pieces of information about the pairs and sequence of the cure.  They will automatically be input in your medical chart.  
+You will receive two pieces of information about the pairs and sequence of the cure.  They will automatically be input in your medical chart.  Once you have enough information you can try a cure.
